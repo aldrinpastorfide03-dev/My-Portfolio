@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aldrin B. Pastorifde | IT Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Syne+Mono&family=Mulish:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <span class="nav-logo">ABP.DEV</span>
+  <div class="nav-links">
+    <button onclick="showPage('home')" class="active" id="nav-home">Home</button>
+    <button onclick="showPage('skills')" id="nav-skills">Skills</button>
+    <button onclick="showPage('achievements')" id="nav-achievements">Achievements</button>
+    <button onclick="showPage('projects')" id="nav-projects">Projects</button>
+    <button onclick="showPage('resume')" id="nav-resume">Resume</button>
+    <button onclick="showPage('education')" id="nav-education">Education</button>
+  </div>
+</nav>
+
+<div class="page active" id="home" style="display:flex;align-items:center;justify-content:center;min-height:100vh;padding-top:64px;position:relative;overflow:hidden;">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div>
+      <div class="hero-tag">✦ Open to opportunities</div>
+      <h1 class="hero-name">Aldrin B.<br><span>Pastorifde</span></h1>
+      <p class="hero-role">IT Student & Aspiring Web Developer passionate about building clean interfaces and learning new technologies every day.</p>
+      <div class="hero-btns">
+        <button class="btn-solid" onclick="showPage('projects')">View Projects</button>
+        <button class="btn-outline" onclick="showPage('resume')">My Resume</button>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img class="hero-avatar" src="profile.jpg" alt="Aldrin Pastorifde" style="object-fit:cover;">
+      <div class="hero-card-name">Aldrin Pastorifde</div>
+      <div class="hero-card-role">BSIT · 2nd Year</div>
+      <div class="hero-card-chips">
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JS</span>
+        <span class="chip">XAMPP</span>
+        <span class="chip">PostgreSQL</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="skills">
+  <div class="section-wrap">
+    <p class="section-label">// skills</p>
+    <h2 class="section-title">What I <span>Know</span></h2>
+    <p class="skills-intro">As a 2nd year BSIT student, I'm actively building my foundation in web development and database management. Here's what I've been working with so far.</p>
+
+    <div class="skills-group">
+      <div class="skills-group-label">Frontend</div>
+      <div class="skills-cards">
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <div class="skill-name">HTML5</div>
+          <div class="skill-level"><div class="skill-level-fill" style="width:75%"></div></div>
+          <div class="skill-level-text">Comfortable</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-name">CSS3</div>
+          <div class="skill-level"><div class="skill-level-fill" style="width:70%"></div></div>
+          <div class="skill-level-text">Comfortable</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⚡</div>
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-level"><div class="skill-level-fill" style="width:50%"></div></div>
+          <div class="skill-level-text">Learning</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="skills-group">
+      <div class="skills-group-label">Backend & Database</div>
+      <div class="skills-cards">
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <div class="skill-name">PostgreSQL</div>
+          <div class="skill-level"><div class="skill-level-fill" style="width:45%"></div></div>
+          <div class="skill-level-text">Beginner</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🔧</div>
+          <div class="skill-name">XAMPP</div>
+          <div class="skill-level"><div class="skill-level-fill" style="width:50%"></div></div>
+          <div class="skill-level-text">Beginner</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🐬</div>
+          <div class="skill-name">MySQL</div>
+          <div class="skill-level"><div class="skill-level-fill" style="width:40%"></div></div>
+          <div class="skill-level-text">Exploring</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="skills-group">
+      <div class="skills-group-label">Tools & Others</div>
+      <div class="skills-cards">
+        <div class="skill-card">
+          <div class="skill-icon">💻</div>
+          <div class="skill-name">VS Code</div>
+          <div class="skill-level"><div class="skill-level-fill" style="width:80%"></div></div>
+          <div class="skill-level-text">Daily Driver</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🐙</div>
+          <div class="skill-name">Git / GitHub</div>
+          <div class="skill-level"><div class="skill-level-fill" style="width:35%"></div></div>
+          <div class="skill-level-text">Beginner</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🖥️</div>
+          <div class="skill-name">Figma</div>
+          <div class="skill-level"><div class="skill-level-fill" style="width:30%"></div></div>
+          <div class="skill-level-text">Exploring</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="achievements">
+  <div class="section-wrap">
+    <p class="section-label">// achievements</p>
+    <h2 class="section-title">My <span>Achievements</span></h2>
+    <p class="achievements-intro">Certifications and milestones I've earned along my IT journey — with more to come as I keep learning.</p>
+    <div class="ach-grid">
+      <div class="ach-card">
+        <div class="ach-icon">🏅</div>
+        <div class="ach-title">TESDA NCII Completer</div>
+        <div class="ach-org">Technical Education and Skills Development Authority</div>
+        <div class="ach-desc">Successfully completed the TESDA National Certificate II program, demonstrating proficiency in technical and vocational competencies.</div>
+        <div class="ach-year">2023 – 2024</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">🖥️</div>
+        <div class="ach-title">Frontend Developer (Team Project)</div>
+        <div class="ach-org">Pamantasan ng Lungsod ng San Pablo</div>
+        <div class="ach-desc">Served as the Frontend Developer for the Appointment Management System school project, handling the entire UI and interface design.</div>
+        <div class="ach-year">2025</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">📚</div>
+        <div class="ach-title">BSIT Academic Progress</div>
+        <div class="ach-org">Pamantasan ng Lungsod ng San Pablo</div>
+        <div class="ach-desc">Successfully completed 1st year of BS Information Technology, building a solid foundation in programming, networking, and systems development.</div>
+        <div class="ach-year">2025 – Present</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">🚀</div>
+        <div class="ach-title">Self-Directed Learner</div>
+        <div class="ach-org">Personal Development</div>
+        <div class="ach-desc">Proactively explored XAMPP and PostgreSQL outside of coursework, demonstrating initiative and commitment to expanding technical skills beyond the classroom.</div>
+        <div class="ach-year">2025 – Present</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="projects">
+  <div class="section-wrap">
+    <p class="section-label">// projects</p>
+    <h2 class="section-title">My <span>Work</span></h2>
+    <p class="projects-intro">School and personal projects I've built while learning web development. Small but meaningful steps in my journey.</p>
+
+    <div class="project-card">
+      <div class="project-thumb">
+        <div class="project-thumb-code">
+          <div class="ln"><span class="ln-num">1</span><span class="cm">// Appointment Management System</span></div>
+          <div class="ln"><span class="ln-num">2</span><span class="kw">function</span> <span class="fn">bookAppointment</span>() {</div>
+          <div class="ln"><span class="ln-num">3</span>&nbsp;&nbsp;<span class="kw">const</span> date = <span class="fn">getDate</span>();</div>
+          <div class="ln"><span class="ln-num">4</span>&nbsp;&nbsp;<span class="kw">const</span> user = <span class="fn">getUser</span>();</div>
+          <div class="ln"><span class="ln-num">5</span>&nbsp;&nbsp;<span class="fn">submitForm</span>({date, user});</div>
+          <div class="ln"><span class="ln-num">6</span>}</div>
+          <div class="ln"><span class="ln-num">7</span><span class="cm">// Frontend by Aldrin</span></div>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-num">Project 01</div>
+        <div class="project-title">Appointment Management System</div>
+        <div class="project-subtitle">// School Project · Frontend Role</div>
+        <div class="project-desc">A web-based appointment management system built as a school group project. I was responsible for the frontend — designing and coding the user interface, forms, and layout that users interact with.</div>
+        <div class="project-tags">
+          <span class="ptag">HTML</span>
+          <span class="ptag">CSS</span>
+          <span class="ptag">JavaScript</span>
+          <span class="ptag">XAMPP</span>
+        </div>
+        <div class="project-links">
+          <a class="plink solid" href="https://github.com/aldrinpastorfide03-dev/Appointment-Management-System" target="_blank">GitHub Repo</a>
+          <a class="plink" href="#">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-thumb">
+        <div class="project-thumb-code">
+          <div class="ln"><span class="ln-num">1</span><span class="cm">-- PostgreSQL Practice</span></div>
+          <div class="ln"><span class="ln-num">2</span><span class="kw">CREATE TABLE</span> <span class="fn">users</span> (</div>
+          <div class="ln"><span class="ln-num">3</span>&nbsp;&nbsp;id <span class="str">SERIAL PRIMARY KEY</span>,</div>
+          <div class="ln"><span class="ln-num">4</span>&nbsp;&nbsp;name <span class="str">VARCHAR(100)</span>,</div>
+          <div class="ln"><span class="ln-num">5</span>&nbsp;&nbsp;email <span class="str">TEXT</span></div>
+          <div class="ln"><span class="ln-num">6</span>);</div>
+          <div class="ln"><span class="ln-num">7</span><span class="cm">-- Learning by doing 🌱</span></div>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-num">Project 02</div>
+        <div class="project-title">XAMPP & PostgreSQL Exploration</div>
+        <div class="project-subtitle">// Personal Practice · Self-Study</div>
+        <div class="project-desc">Personal exploration project where I set up a local development environment using XAMPP and practiced database operations with PostgreSQL — writing queries, creating tables, and understanding how backends connect with frontends.</div>
+        <div class="project-tags">
+          <span class="ptag">XAMPP</span>
+          <span class="ptag">PostgreSQL</span>
+          <span class="ptag">SQL</span>
+          <span class="ptag">Self-Study</span>
+        </div>
+        <div class="project-links">
+          <a class="plink solid" href="https://github.com/aldrinpastorfide" target="_blank">GitHub Repo</a>
+          <a class="plink" href="#">View Details</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="page" id="resume">
+  <div class="section-wrap">
+    <p class="section-label">// resume</p>
+    <h2 class="section-title">My <span>Resume</span></h2>
+    <div class="resume-grid">
+      <div class="resume-col">
+        <div class="resume-section">
+          <div class="resume-section-title">Experience</div>
+          <div class="resume-item">
+            <div class="resume-item-dot"></div>
+            <div class="resume-item-title">Frontend Developer</div>
+            <div class="resume-item-org">Appointment Management System</div>
+            <div class="resume-item-period">2024 · School Project</div>
+            <div class="resume-item-desc">Designed and developed the full frontend UI of a school-based appointment system. Handled layout, forms, and user interaction using HTML, CSS, and JavaScript.</div>
+          </div>
+          <div class="resume-item">
+            <div class="resume-item-dot"></div>
+            <div class="resume-item-title">TESDA NCII Completer</div>
+            <div class="resume-item-org">TESDA</div>
+            <div class="resume-item-period">2023 – 2024 · Certification</div>
+            <div class="resume-item-desc">Completed a technical-vocational program under TESDA, developing disciplined work habits and technical foundational knowledge.</div>
+          </div>
+        </div>
+        <div class="resume-section">
+          <div class="resume-section-title">Education</div>
+          <div class="resume-item">
+            <div class="resume-item-dot"></div>
+            <div class="resume-item-title">BS Information Technology</div>
+            <div class="resume-item-org">Pamantasan ng Lungsod ng San Pablo</div>
+            <div class="resume-item-period">2024 – Present · 2nd Year</div>
+            <div class="resume-item-desc">Currently pursuing a degree in Information Technology with a focus on web systems development and database management.</div>
+          </div>
+        </div>
+      </div>
+      <div class="resume-col">
+        <div class="resume-section">
+          <div class="resume-section-title">Technical Skills</div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-header"><span>HTML & CSS</span><span class="skill-bar-pct">75%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width:75%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-header"><span>JavaScript</span><span class="skill-bar-pct">50%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width:50%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-header"><span>PostgreSQL</span><span class="skill-bar-pct">45%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width:45%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-header"><span>XAMPP</span><span class="skill-bar-pct">50%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width:50%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-header"><span>Git / GitHub</span><span class="skill-bar-pct">35%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width:35%"></div></div>
+          </div>
+        </div>
+        <div class="resume-section">
+          <div class="resume-section-title">Soft Skills</div>
+          <div class="resume-item">
+            <div class="resume-item-dot"></div>
+            <div class="resume-item-title">Team Collaboration</div>
+            <div class="resume-item-desc">Worked effectively within a dev team on a full-stack school project, coordinating frontend deliverables with the backend team.</div>
+          </div>
+          <div class="resume-item">
+            <div class="resume-item-dot"></div>
+            <div class="resume-item-title">Self-directed Learning</div>
+            <div class="resume-item-desc">Independently explored XAMPP and PostgreSQL outside of class requirements, showing initiative and curiosity.</div>
+          </div>
+          <div class="resume-item">
+            <div class="resume-item-dot"></div>
+            <div class="resume-item-title">Problem Solving</div>
+            <div class="resume-item-desc">Comfortable breaking down UI problems and finding practical solutions using available tools and resources.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="education">
+  <div class="section-wrap">
+    <p class="section-label">// education</p>
+    <h2 class="section-title">Educational <span>Background</span></h2>
+    <div class="edu-timeline">
+
+      <div class="edu-item">
+        <div class="edu-dot"></div>
+        <div class="edu-level">College · Present</div>
+        <div class="edu-school">Pamantasan ng Lungsod ng San Pablo</div>
+        <div class="edu-program">BS Information Technology</div>
+        <div class="edu-period">2023 – Present · 2nd Year</div>
+        <div class="edu-desc">Currently in my 2nd year of BSIT, studying core subjects in web systems, programming fundamentals, database management, networking, and software development. Participated in a group project as frontend developer for an Appointment Management System.</div>
+        <div class="edu-badges">
+          <span class="edu-badge">HTML / CSS / JS</span>
+          <span class="edu-badge">PostgreSQL</span>
+          <span class="edu-badge">XAMPP</span>
+          <span class="edu-badge">Web Systems</span>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-dot"></div>
+        <div class="edu-level">Vocational · Certification</div>
+        <div class="edu-school">TESDA</div>
+        <div class="edu-program">National Certificate II (NCII) Completer</div>
+        <div class="edu-period">2023 – 2024</div>
+        <div class="edu-desc">Completed the TESDA NCII program, gaining technical-vocational certification and building a foundation in disciplined technical work. This certification complements my IT degree by reinforcing practical, hands-on skills.</div>
+        <div class="edu-badges">
+          <span class="edu-badge">TESDA Certified</span>
+          <span class="edu-badge">NCII</span>
+          <span class="edu-badge">Technical Skills</span>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-dot"></div>
+        <div class="edu-level">Senior High School</div>
+        <div class="edu-school">Crecencia Drusilla Lopez SHS</div>
+        <div class="edu-program">TVL – Computer System Servicing</div>
+        <div class="edu-period">2022 – 2024</div>
+        <div class="edu-desc">Completed Senior High School under the TVL strand with a specialization in Computer System Servicing, building technical foundations that led to pursuing BS Information Technology at the college level.</div>
+        <div class="edu-badges">
+          <span class="edu-badge">TVL Strand</span>
+          <span class="edu-badge">Computer System Servicing</span>
+          <span class="edu-badge">SHS Graduate</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span class="footer-text">© 2025 Aldrin B. Pastorifde</span>
+  <div class="footer-links">
+    <a href="https://github.com/aldrinpastorfide03-dev" target="_blank">GitHub</a>
+    <a href="https://mail.google.com/mail/?view=cm&to=aldrinpastorfide03@gmail.com" target="_blank">Email</a>
+  </div>
+</footer>
+
+<div class="scroll-indicator" id="scroll-indicator">
+  <span>scroll</span>
+  <div class="scroll-arrow">
+    <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
